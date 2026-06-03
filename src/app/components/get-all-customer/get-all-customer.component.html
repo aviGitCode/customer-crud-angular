@@ -1,0 +1,66 @@
+<div class="customer">
+
+
+  <div class="button-group">
+
+    <button routerLink="/customer" class="post-btn">
+      Post Customer
+    </button>
+    
+
+    <button class="add-btn" routerLink="">
+      Home
+    </button>
+
+  </div>
+
+  <div class="search-container">
+
+    <input
+        type="text"
+        class="search-box"
+        placeholder="Search customer by name..."
+        [(ngModel)]="searchKeyword"
+        (input)="searchCustomer()">
+
+</div>
+
+  <h2>Customer List</h2>
+
+  <table class="customer-table">
+
+
+
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Address</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr *ngFor="let customer of customers">
+        <td>{{customer.id}}</td>
+        <td>{{customer.name}}</td>
+        <td>{{customer.email}}</td>
+        <td>{{customer.phone}}</td>
+        <td>{{customer.address}}</td>
+
+        <td>
+          <button class="edit-btn" routerLink="/customers/{{customer.id}}">Update</button>
+          <button class="delete-btn" (click)="deleteCustomer(customer.id)">Delete</button>
+        </td>
+      </tr>
+
+
+
+    </tbody>
+
+  </table>
+
+</div>

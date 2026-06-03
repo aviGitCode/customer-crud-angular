@@ -1,0 +1,139 @@
+/* Background */
+
+.home-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #aadae9,
+        #cca8ef
+    );
+
+    padding: 20px;
+}
+
+/* Main Card */
+
+.home-card {
+    width: 90%;
+    max-width: 900px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 40px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+
+.home-card h1 {
+    color: #333;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+/* Description */
+
+.home-card p {
+    color: #666;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Buttons */
+
+.button-group {
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.button-group button {
+    border: none;
+    padding: 14px 30px;
+    margin: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* Customer List Button */
+
+.list-btn {
+    background: #2196f3;
+    color: white;
+}
+
+.list-btn:hover {
+    background: hwb(224 16% 20%);
+    transform: translateY(-3px);
+}
+
+/* Add Customer Button */
+
+.add-btn {
+    background: #28a745;
+    color: white;
+}
+
+.add-btn:hover {
+    background: #218838;
+    transform: translateY(-3px);
+}
+
+/* Info Cards */
+
+.info-section {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.info-card {
+    width: 220px;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.info-card h3 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.info-card p {
+    font-size: 14px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .home-card h1{
+        font-size:28px;
+    }
+
+    .button-group button{
+        width:100%;
+    }
+
+    .info-card{
+        width:100%;
+    }
+}
